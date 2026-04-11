@@ -99,6 +99,6 @@ Contributions are welcome! If you'd like to contribute, please fork the reposito
 
 ## ⚖️ License
 
-Distributed under the MIT License. See `LICENSE` for more information.
+Distributed under the APACHE License. See `LICENSE` for more information.
 
 ---
