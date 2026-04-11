@@ -55,18 +55,18 @@ $RECYCLE.BIN/
 hs_err_pid*
 
 ### Project Specific ###
-roam.db
-roamdb.*
+/roam.db
+/roamdb.*
 *.mv.db
 *.trace.db
 *.db
 !src/main/resources/*.db
-settings.json
-.roam/
-roam/
-data/
-output/
-temp/
+/settings.json
+/.roam/
+/roam/
+/data/
+/output/
+/temp/
 
 ### Security & Configuration ###
 .env
