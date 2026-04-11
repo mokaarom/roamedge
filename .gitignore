@@ -1,0 +1,80 @@
+# Java and Gradle
+*.class
+*.jar
+*.war
+*.ear
+.gradle/
+build/
+bin/
+out/
+!gradle/wrapper/gradle-wrapper.jar
+!**/src/main/**/build/
+!**/src/test/**/build/
+.kotlin/
+
+### IntelliJ IDEA ###
+.idea/
+*.iws
+*.iml
+*.ipr
+
+### Eclipse ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings/
+.springBeans
+.sts4-cache
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+### VS Code ###
+.vscode/
+
+### OS Specific ###
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msm
+*.msp
+*.lnk
+
+### Logs ###
+*_log.txt
+*.log
+hs_err_pid*
+
+### Project Specific ###
+roam.db
+roamdb.*
+*.mv.db
+*.trace.db
+*.db
+!src/main/resources/*.db
+settings.json
+.roam/
+roam/
+data/
+output/
+temp/
+
+### Security & Configuration ###
+.env
+database.properties
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+.idea/dataSources.local.xml
+.idea/dataSources.xml
+.idea/dataSources/
